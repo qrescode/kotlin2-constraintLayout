@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">kotlin2-constraintLayout</string>
+    <string name="user_name">Pavel Durov</string>
+    <string name="last_seen">last seen at 01:02</string>
+    <string name="user_status">Product Manager at Telegram since 10.10.1984</string>
+    <string name="message_clicked">Message button press</string>
 </resources>
